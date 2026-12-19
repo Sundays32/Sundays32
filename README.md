@@ -11,7 +11,7 @@
 
 <br><br>
 
-[linkedin]: https://www.linkedin.com/in/sandesh-rao-0b9714208/
+[linkedin]: https://www.linkedin.com/in/sandesh-rao-udupi-0b9714208/
 
 <!---
 Sundays32/Sundays32 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

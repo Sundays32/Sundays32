@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Sandesh
-- - 💻 Angular developer
+- 💻 Angular developer
 - ⚙ Mechanical Engineering Graduate
 - 👀 Interested in AI/ML
 
